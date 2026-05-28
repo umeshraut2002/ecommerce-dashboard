@@ -1,0 +1,10 @@
+services:
+  ecommerce-admin:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ecommerce-admin:latest
+    ports:
+      - "80:80"
+    environment:
+      - NODE_ENV=production
